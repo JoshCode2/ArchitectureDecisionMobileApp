@@ -1,0 +1,37 @@
+ADR 001 - Navigation Strategy
+
+Title
+
+Navigation Strategy.
+
+Status
+
+Accepted.
+
+Context
+
+The mobile app requires navigation between multiple screens such as:
+Homescreen.
+Log-in screen.
+Dashboard.
+Overview of tasks and schedule.
+Student Task Manager Screen.
+Manager for adding, removing, and editing tasks.
+
+This app must support both Android and iOS using React Native.
+
+Decision
+
+We will be implementing React navigation, including a react bottom tab navigator for switching screen between dashboard, calendar, tasks screen, and profile. And a top navigation bar with a hamburger menu will be implemented for users to access settings, help, and about.
+
+This will allow an easy-to-use framework for the user to navigate between screens.
+
+Consequence
+
+Positive
+Provide consistent navigation for the user and across platforms.
+Easy development process with React.
+
+Negative
+Mixing multiple navigation patterns might lead to inconsistent user experience if not designed carefully.
+Testing is required to ensure navigation works between screens.

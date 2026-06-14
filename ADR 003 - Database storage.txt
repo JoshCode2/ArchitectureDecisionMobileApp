@@ -1,0 +1,33 @@
+ADR 003 - Database storage 
+
+Title
+
+Database Storage Strategy
+
+Status
+
+Accepted
+
+
+Context
+
+Our Student Task Manager app needs a place to store user information, tasks, reminders, and task status. The app will be used on both Android and iOS devices. Users may also switch devices in the future, so their information should not be lost. The team needed to decide whether to use local storage on the device or a remote database. We wanted a solution that is easy to use with React Native and can support future features if the app grows.
+
+Decision
+
+We decided to use Firebase Firestore as a remote database. Firestore works well with React Native and supports both Android and iOS. It allows us to store user accounts, tasks, reminders, and task information online.
+Firebase Authentication can also be used to connect user data to individual accounts.
+
+Consequence
+
+Positive
+
+Users can access their data on different devices by logging in to their account.
+Data will not be lost if the application is deleted or reinstalled.
+Firebase Firestore works well with React Native and supports future application growth.
+
+Negative
+
+An internet connection is required to access and update data.
+The team will need time to learn Firebase setup and configuration.
+The application depends on Firebase services to function properly.

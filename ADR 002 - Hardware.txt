@@ -1,0 +1,27 @@
+ADR 002 - Hardware
+Title
+
+Hardware Usage
+
+Status
+
+Accepted
+
+Context
+
+The app may need limited device hardware depending on the features we include. The features add permissions and complexity, so we must decide early which ones are necessary and which ones are not.
+
+Decision
+
+We will use a camera - For taking and uploading pictures or documents.
+
+Consequence
+
+Positive:
+Students can upload photos easily, like pictures of assignments, notes, docs or reminders, instead of typing everything out manually.
+It improves the overall user experience, making the app feel more modern, simple and convenient.
+
+Negative:
+It requires permissions, so the app must ask the user for access to the camera.
+More testing is needed, especially to make sure the camera works on different devices and behaves correctly.
+Hardware features can fail or behave differently depending on the phone model.
